@@ -1,0 +1,12 @@
+{
+  "appearance": {
+    "editorAntialiasing": "greyscale",
+    "fullPathInTitle": true,
+    "locale": "en",
+    "showToolWindowNames": false,
+    "smallTreeIndents": false,
+    "syncWithOs": false,
+    "theme": "dark",
+    "widescreenToolWindows": true
+  }
+}
