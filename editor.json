@@ -1,5 +1,14 @@
 {
   "editor": {
-    "colorScheme": "theme-default"
+    "appearance": {
+      "methodSeparators": false,
+      "rainbowIndentGuides": false,
+      "smoothCaretBlinking": true,
+      "smoothCaretMovement": true
+    },
+    "colorScheme": "theme-default",
+    "tabs": {
+      "markModified": true
+    }
   }
 }
