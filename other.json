@@ -1,5 +1,13 @@
 {
   "files": {
     "localHistoryMaxMb": 256
+  },
+  "notifications": {
+    "groups": {
+      "updates": {
+        "display": "none",
+        "log": true
+      }
+    }
   }
 }
