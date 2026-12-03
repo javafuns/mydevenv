@@ -6,7 +6,10 @@
       "smoothCaretBlinking": true,
       "smoothCaretMovement": true
     },
-    "colorScheme": "theme-default",
+    "codeEditing": {
+      "stickyLinesMax": 5
+    },
+    "colorScheme": "dark",
     "tabs": {
       "markModified": true
     }
