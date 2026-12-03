@@ -1,4 +1,7 @@
 {
+  "agents": {
+    "showCost": true
+  },
   "files": {
     "localHistoryMaxMb": 256
   },
